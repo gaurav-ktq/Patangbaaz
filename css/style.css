@@ -1,0 +1,18 @@
+*{box-sizing:border-box;margin:0}
+body{background:#1d2a5c;color:#1d2a5c;font:16px Mukta,sans-serif;display:grid;place-items:center;height:100dvh;touch-action:none}
+#stage{position:relative;width:min(100vw,177.8dvh);aspect-ratio:16/9;container-type:size;font-size:min(2.1vw,3.7dvh)}
+canvas,#screen{position:absolute;inset:0;width:100%;height:100%}
+#screen{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7em;padding:1em;overflow:auto;text-align:center}
+#screen.hud{justify-content:flex-start;align-items:flex-end;pointer-events:none}
+.hud button{pointer-events:auto}
+h1,h2{font-family:'Yatra One',serif;font-weight:400;line-height:1.1}
+h1{font-size:2.6em;color:#c8246b}
+.panel{background:#fff8e8;border:3px solid #1d2a5c;padding:.8em 1.2em;max-width:92%}
+.row{display:flex;gap:.5em;flex-wrap:wrap;justify-content:center;align-items:center}
+button{font:700 1em Mukta,sans-serif;background:#f4a51c;color:#1d2a5c;border:2px solid #1d2a5c;padding:.3em .9em;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid #c8246b}
+button.on{background:#c8246b;color:#fff}
+#touch{position:absolute;right:2%;bottom:3%;display:flex;gap:1em}
+#touch[hidden]{display:none}
+#touch button{width:5em;height:5em;border-radius:50%;user-select:none}
