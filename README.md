@@ -1,6 +1,5 @@
 # 🪁 PATANGBAAZ: Aasmaan Ka Sultan
 
-![Patangbaaz cover](docs/cover.png)
 
 A kite-fighting arcade game for **Makar Sankranti**, playable in the browser on phones and computers.
 
@@ -106,18 +105,10 @@ Open http://localhost:8000. Opening `index.html` directly will not work, because
 
 **Deploy:** Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
 
-## 7. Screenshots
-> ✏️ **EDIT THIS:** put four screenshots in `docs/` with exactly these names: `select.png`, `map.png`, `duel.png`, `result.png`. Then delete this note.
-
-| Kite selection | Rooftop map |
-|---|---|
-| ![Kite selection](docs/select.png) | ![Rooftop map](docs/map.png) |
-| **Pench duel** | **Result** |
-| ![Pench duel](docs/duel.png) | ![Result](docs/result.png) |
 
 ## 8. Credits and references
 - **Developer:** Gaurav Kumar ([GitHub](https://github.com/gaurav-ktq), [LinkedIn](https://linkedin.com/in/gaurav-ktq))
-- **AI assistance:** Claude, used for design and code.
+- **AI assistance:** Claude used for code. 
 - **Artwork and sound:** game graphics and effects are generated in code.
 - **Cover image:** made with Canva.
 - **Font:** [Lilita One](https://fonts.google.com/specimen/Lilita+One), Open Font License.
