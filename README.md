@@ -4,9 +4,8 @@
 
 A kite-fighting arcade game for **Makar Sankranti**, playable in the browser on phones and computers.
 
-**▶️ Play now:** https://gaurav-ktq.github.io/patangbaaz/
+**▶️ Play now:** https://gaurav-ktq.github.io/Patangbaaz/
 
-> ✏️ **EDIT THIS:** check the link above. It is correct only if your repository is named `patangbaaz`. Then delete this note.
 
 ## 1. Project overview and objectives
 Patangbaaz puts you on a city rooftop, flying a kite and cutting rivals out of the sky. You earn coins, unlock better kites and manja, and climb six rooftops.
