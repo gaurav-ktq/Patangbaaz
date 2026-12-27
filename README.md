@@ -45,8 +45,5 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Deploy
 Push to a public GitHub repo, then Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
 
-## Screenshots
-Add images to `docs/` and link them here.
-
 ## Credits
 Built by Gaurav Kumar with AI assistance (Claude). Graphics and sounds are generated in code. Fonts: Yatra One and Mukta (Google Fonts, OFL).
